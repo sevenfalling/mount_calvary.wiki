@@ -211,4 +211,4 @@ The ring was given to Rev. Dr. Felix G. Williams, III upon his graduation from s
 The second confirmation came when they held a photo shoot at the church that prominently featured models who appeared to look like the family members of Micah. Micah wrote about the [Pastoral Anniversary on medium.com](https://medium.com/@theServantsoftheCreator/40th-pastoral-anniversary-9ce004764732).
 
 ## See Also
-* [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide)
+* [[Mount Calvary Missionary Baptist Church, Inc|Mount Calvary Missionary Baptist Church]]
