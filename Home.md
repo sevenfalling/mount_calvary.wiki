@@ -1,1 +1,1 @@
-This wiki is dedicated to the [[The Massacre at Mount Calvary Baptist Church|]].
+This wiki is dedicated to the [[The Massacre of Mount Calvary Baptist Church|]].
