@@ -1,1 +1,1 @@
-This wiki is dedicated to the [[The Massacre of Mount Calvary Baptist Church|]].
+This wiki is dedicated to the [[The Massacre of Mount Calvary Baptist Church|]] or the charade [[Mount Calvary Missionary Baptist Church, Inc.|Mount Calvary Missionary Baptist Church]] left in its place. 
