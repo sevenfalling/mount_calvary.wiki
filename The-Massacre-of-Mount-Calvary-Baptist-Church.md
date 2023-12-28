@@ -1,8 +1,3 @@
-# Notice
-All mission23 content has been moved to theServants organization on github. See [theServants](https://github.com/theServants).
-
-Access to this wiki has been compromised by the CIA and US federal government. Please remember to Pray To Verify all content you see on either. 
-***
 _“A massacre is the killing of a large number of people, especially those who are not involved in any fighting or have no way of defending themselves. A massacre is generally considered to be morally unacceptable, especially when perpetrated by a group of political actors against defenseless victims.”_ - Wikipedia
 
 The article begins after the warnings. These are necessary to keep readers and interested parties safe from harm. 
